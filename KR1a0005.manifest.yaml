@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1a0005/v1
 canonical_location: https://kanripo.org/bkk/KR1a0005/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 陸氏易解
   date: '2015-08-24 21:53:19.424404'
@@ -20,11 +20,11 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR1a0005_000.yaml, hash: 'sha256:1a1119bd6846733ead38fc2df135fedc0f861206b7f5265de1a9ae516e25ead7'}
-  - {seq: 1, filename: KR1a0005_001.yaml, hash: 'sha256:3b984f198bfe2d84ad090282f4cfc855f942162bab09c0a4c17ae776179835c3'}
+  - {seq: 0, filename: KR1a0005_000.yaml, hash: 'sha256:295734d8a07e26bebcfd75523734100e637ee837f97891956f1353d914acb9fd'}
+  - {seq: 1, filename: KR1a0005_001.yaml, hash: 'sha256:badb7d9b4f67b15acf2bfa588f31195b961bc101fb6a603b0adb1193c3e6255f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR1a0005_000.markers.yaml, hash: 'sha256:01d7dd91c7291771a593b54aff28ab1ab4c26afbd0bedbebffced6b5f5444c06'}
-  - {seq: 1, role: markers, filename: assets/KR1a0005_001.markers.yaml, hash: 'sha256:db33234a8eebd4dd7f43aa711b933657447c38a2b09f9ae7bcfda78698393606'}
+  - {seq: 0, role: markers, filename: assets/KR1a0005_000.markers.yaml, hash: 'sha256:350fa8e087b7a63e1ef2780bab83def03bc09d2936e454f33696be4306e86302'}
+  - {seq: 1, role: markers, filename: assets/KR1a0005_001.markers.yaml, hash: 'sha256:655f0e91ae09dcbb590983cffbb79dfc37fbc4b5c24274857137871e7a74022d'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,4 +46,7 @@ table_of_contents:
   label: 陸氏易解
   type: section
   level: 1
-hash: sha256:3d332f91541d775b9050a4be3305cd7fbaec3f4d26ac26f3de3769a4c3a13bb6
+hash: sha256:01f9f8ddd58044146ac6ec6554465a63c0b6ee27bd569aef8c215116d5697582
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
