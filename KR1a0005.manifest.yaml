@@ -23,8 +23,8 @@ assets:
   - {seq: 0, filename: KR1a0005_000.yaml, hash: 'sha256:295734d8a07e26bebcfd75523734100e637ee837f97891956f1353d914acb9fd'}
   - {seq: 1, filename: KR1a0005_001.yaml, hash: 'sha256:badb7d9b4f67b15acf2bfa588f31195b961bc101fb6a603b0adb1193c3e6255f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR1a0005_000.markers.yaml, hash: 'sha256:350fa8e087b7a63e1ef2780bab83def03bc09d2936e454f33696be4306e86302'}
-  - {seq: 1, role: markers, filename: assets/KR1a0005_001.markers.yaml, hash: 'sha256:655f0e91ae09dcbb590983cffbb79dfc37fbc4b5c24274857137871e7a74022d'}
+  - {seq: 0, role: markers, filename: assets/KR1a0005_000.markers.yaml, hash: 'sha256:41cb0bd74a00522c1c33e7a08d830d674c7fdf2aa4ec61b1285dff4cc0c3760a'}
+  - {seq: 1, role: markers, filename: assets/KR1a0005_001.markers.yaml, hash: 'sha256:b6b2a2cf0cfc37fc9f44c0ca56b7dcc512bfe8fde5aeafe9157dbec0ce99b11b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,7 +46,7 @@ table_of_contents:
   label: 陸氏易解
   type: section
   level: 1
-hash: sha256:01f9f8ddd58044146ac6ec6554465a63c0b6ee27bd569aef8c215116d5697582
+hash: sha256:865d258430e6b6762eb83491201c2e7fb29cabe5a0d9da7dfd57f0f631b53032
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
